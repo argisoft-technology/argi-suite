@@ -10,6 +10,12 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+  # Al tocar el script o este archivo se rehace en el acto, para no esperar al turno.
+  push:
+    paths:
+      - 'herramientas/manifiesto.py'
+      - '.github/workflows/manifiesto.yml'
+
 
 permissions:
   contents: write
