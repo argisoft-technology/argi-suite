@@ -1,0 +1,43 @@
+name: Reescribir el manifiesto
+
+# Mantiene suite.json al dia sin que nadie lo edite a mano.
+#
+# Cada 15 minutos, y tambien a mano, lee el ultimo Release de cada app de la suite y del lanzador,
+# y saca de su cuerpo la linea que escriben los workflows al publicar. Si nada cambio, no hay
+# commit. Si no se puede leer ningun Release, no toca el archivo.
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  manifiesto:
+    name: suite.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Reescribir el manifiesto
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 herramientas/manifiesto.py
+
+      - name: Guardar si cambio
+        run: |
+          set -e
+          if git diff --quiet -- suite.json; then
+            echo "Sin cambios: el manifiesto ya estaba al dia."
+            exit 0
+          fi
+          git config user.name "Argi Soft Technology"
+          git config user.email "375842696+argisoft-technology@users.noreply.github.com"
+          git add suite.json
+          git commit -m "Manifiesto: versiones publicadas"
+          git push
+          echo "Manifiesto actualizado."
+          cat suite.json
