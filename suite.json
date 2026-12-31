@@ -1,38 +1,38 @@
 {
   "esquema": 1,
-  "actualizado": "2026-12-31T15:20:31Z",
+  "actualizado": "2026-12-31T15:43:03Z",
   "apps": [
     {
       "id": "phone",
       "paquete": "com.argisofttechnology.argiphone",
-      "version": "1.26",
-      "versionCode": 32,
-      "url": "https://github.com/argisoft-technology/argi-phone/releases/download/v1.26/ArgiPhone-1.26.apk",
-      "sha256": "e211f46b5fa694be5a90014e59401846c89e5dc65f3bfe1e32b5abefa9bc16ab"
+      "version": "1.27",
+      "versionCode": 33,
+      "url": "https://github.com/argisoft-technology/argi-phone/releases/download/v1.27/ArgiPhone-1.27.apk",
+      "sha256": "dc083592ae5863a2468fa051b4e6afc6de1b707a0e7b82e1b218a54c4dbb8c91"
     },
     {
       "id": "sms",
       "paquete": "com.argisofttechnology.argisms",
-      "version": "1.8.1",
-      "versionCode": 10,
-      "url": "https://github.com/argisoft-technology/argi-sms/releases/download/v1.8.1/ArgiSMS-1.8.1.apk",
-      "sha256": "507b48ae6057c63229433e18bca690e0216145f4afc5f57a62c27285d1664186"
+      "version": "1.8.2",
+      "versionCode": 11,
+      "url": "https://github.com/argisoft-technology/argi-sms/releases/download/v1.8.2/ArgiSMS-1.8.2.apk",
+      "sha256": "3f3eefc7f072cde0b8ece50a4257aed373ce230653560d8437edcc51423e7c7e"
     },
     {
       "id": "notifications",
       "paquete": "com.argisofttechnology.arginotifications",
-      "version": "1.3",
-      "versionCode": 4,
-      "url": "https://github.com/argisoft-technology/argi-notifications/releases/download/v1.3/ArgiNotifications-1.3.apk",
-      "sha256": "476c52a7d2b1fc88656f2e685b30aa154ec3e6df44b8a4ce604cab735f488043"
+      "version": "1.4",
+      "versionCode": 5,
+      "url": "https://github.com/argisoft-technology/argi-notifications/releases/download/v1.4/ArgiNotifications-1.4.apk",
+      "sha256": "5483a8665960fb4afe64a35b7e0d77a15a058d50c59d5ee2bb996652809ccee2"
     },
     {
       "id": "alarm",
       "paquete": "com.argisofttechnology.argialarm",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "url": "https://github.com/argisoft-technology/argi-alarm/releases/download/v1.0.0/ArgiAlarm-1.0.0.apk",
-      "sha256": "05659913724a1a3c6784d15ac8bba8add87ca21d3830c2a155e0433a64bb61b4"
+      "version": "1.0.1",
+      "versionCode": 2,
+      "url": "https://github.com/argisoft-technology/argi-alarm/releases/download/v1.0.1/ArgiAlarm-1.0.1.apk",
+      "sha256": "b908005860efb0a65c5b70a741cea8db21859691c4180676ae86ba00a44b8f9e"
     }
   ],
   "lanzador": {
