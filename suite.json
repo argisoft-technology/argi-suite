@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "actualizado": "2026-12-31T15:48:04Z",
+  "actualizado": "2026-12-31T15:51:27Z",
   "apps": [
     {
       "id": "phone",
@@ -37,9 +37,9 @@
   ],
   "lanzador": {
     "paquete": "com.argisofttechnology.argilauncher",
-    "version": "1.7.7",
-    "versionCode": 15,
-    "url": "https://github.com/argisoft-technology/argi-launcher/releases/download/v1.7.7/ArgiLauncher-1.7.7.apk",
-    "sha256": "29f547cc2edc2497c139f79417373c6205bd1d711da8d22a0eb99615cdf032ae"
+    "version": "1.7.8",
+    "versionCode": 16,
+    "url": "https://github.com/argisoft-technology/argi-launcher/releases/download/v1.7.8/ArgiLauncher-1.7.8.apk",
+    "sha256": "a549c3729d6ad32da3a5f09689c628aacbceb816c7a3ccc902d5889532e106a8"
   }
 }
